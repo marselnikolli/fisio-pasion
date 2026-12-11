@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fisiopasion · Fizioterapi në Tiranë</title>
+<meta name="description" content="Fisiopasion, studio fizioterapie në Tiranë. Fizioterapi, Cranio Sacral, ABC dhe SFL. Rezervo online.">
+<link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+<link rel="preload" href="assets/fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Kalo te përmbajtja</a>
+
+<header class="site-header" id="header">
+  <span class="scroll-bar" id="scrollBar" aria-hidden="true"></span>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Fisiopasion, from pain to wellness">
+      <span class="wm" aria-hidden="true"><span class="wl">FIS</span><svg class="i-spine" viewBox="0 0 66 66" focusable="false"><path class="sw" d="M32 2C35 17 24 27 4 33C19 22 30 14 32 2Z"/><path class="sw" d="M38 18C47 14 57 19 63 31C54 23 46 22 38 18Z"/><circle class="dot" cx="33.0" cy="28.0" r="2.90"/><circle class="dot" cx="33.9" cy="32.7" r="2.78"/><circle class="dot" cx="34.2" cy="37.4" r="2.66"/><circle class="dot" cx="33.8" cy="42.1" r="2.54"/><circle class="dot" cx="32.9" cy="46.8" r="2.42"/><circle class="dot" cx="32.1" cy="51.5" r="2.30"/><circle class="dot" cx="31.8" cy="56.2" r="2.18"/><circle class="dot" cx="32.2" cy="60.9" r="2.06"/></svg><span class="wl">OPASION</span></span>
+      <span class="tag" aria-hidden="true">from pain to wellness</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services" data-i18n="nav.services">Shërbimet</a>
+      <a href="#packages" data-i18n="nav.packages">Paketat</a>
+      <a href="#team" data-i18n="nav.team">Ekipi</a>
+      <a href="#contact" data-i18n="nav.contact">Kontakti</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="sq" aria-pressed="true">SQ</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-sm" href="#booking" data-i18n="nav.book">Rezervo</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 class="display" id="heroTitle">
+        <span class="l1" data-i18n="hero.l1">Nga dhimbja</span>
+        <span class="l2"><span data-i18n="hero.l2">te</span> <span data-i18n="hero.l3">mirëqenia.</span></span>
+      </h1>
+      <p class="lead" data-i18n="hero.lead">Studio fizioterapie në Rrugën Shpatajt. Terapi manuale, korrigjim biostrukturor dhe kujdes që fillon me dëgjimin e problemit tënd.</p>
+      <div class="actions">
+        <a class="btn" href="#booking" data-i18n="hero.cta">Rezervo seancën</a>
+        <a class="link" href="#services" data-i18n="hero.cta2">Shih shërbimet</a>
+      </div>
+    </div>
+    <figure class="spine-fig" aria-hidden="true">
+      <svg id="spineSvg" viewBox="0 0 440 640" role="presentation" focusable="false"></svg>
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="facts">
+      <div class="fact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/></svg>
+        <div><span class="k" data-i18n="facts.addr">Adresa</span><span>Rruga Shpatajt, Tiranë</span></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div><span class="k" data-i18n="facts.hours">Orari</span><span data-i18n="facts.hoursVal">E hënë–E premte 09–20 · E shtunë 09–13</span>
+        <span class="open" id="openState"><i></i><b id="openTxt"></b></span></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2.500"/><path d="m15 10.500 6-3v9l-6-3"/></svg>
+        <div><span class="k" data-i18n="facts.online">Konsultë online</span><span data-i18n="facts.onlineVal">30 minuta, falas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="sec">
+  <div class="wrap svc-layout">
+    <header class="sec-head">
+      <h2 class="h2" data-i18n="svc.title">Gjashtë mënyra për të nisur</h2>
+      <p class="todo" data-i18n="svc.todo">TODO (klinika): përshkrimet janë tekst provë dhe duhet të miratohen.</p>
+    </header>
+    <ul class="svc-list" id="svcList"></ul>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="band" id="how">
+  <div class="wrap">
+    <p class="statement" data-i18n="statement">Fisiopasion është një studio fizioterapie në Tiranë. Çdo seancë fillon me një bisedë dhe një vlerësim, pastaj me trajtimin që i përshtatet trupit tënd.</p>
+    <ol class="steps4">
+      <li><span class="n">1</span><h3 data-i18n="hw.1t">Rezervo</h3><p data-i18n="hw.1p">Plotëso formularin më poshtë. Të kthejmë përgjigje për të konfirmuar orarin.</p></li>
+      <li><span class="n">2</span><h3 data-i18n="hw.2t">Vlerësim</h3><p data-i18n="hw.2p">Dëgjojmë historinë e dhimbjes dhe shohim si lëviz.</p></li>
+      <li><span class="n">3</span><h3 data-i18n="hw.3t">Trajtim</h3><p data-i18n="hw.3p">Terapi manuale e përshtatur për ty.</p></li>
+      <li><span class="n">4</span><h3 data-i18n="hw.4t">Në shtëpi</h3><p data-i18n="hw.4p">Ushtrime të thjeshta për të mbajtur rezultatin.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- INSIDE THE CLINIC -->
+<section class="sec gallery" id="clinic">
+  <div class="wrap">
+    <header class="sec-head gl-head">
+      <h2 class="h2" data-i18n="gl.title">Brenda klinikës</h2>
+      <a class="link" id="igGalleryLink" href="#" target="_blank" rel="noopener" data-i18n="gl.more">Më shumë në Instagram</a>
+    </header>
+    <div class="gl">
+      <figure class="g1"><img src="assets/img/clinic-sign.jpg" alt="" width="480" height="330" loading="lazy"><figcaption data-i18n="gl.c1">Kabineti në Rrugën Shpatajt</figcaption></figure>
+      <figure class="g2"><img src="assets/img/clinic-treatment.jpg" alt="" width="360" height="540" loading="lazy"><figcaption data-i18n="gl.c2">Trajtim me terapist</figcaption></figure>
+      <figure class="g3"><img src="assets/img/clinic-exercise.jpg" alt="" width="360" height="435" loading="lazy"><figcaption data-i18n="gl.c3">Ushtrime për në shtëpi</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages" class="sec">
+  <div class="wrap split">
+    <header class="sec-head">
+      <h2 class="h2" data-i18n="pk.title">Një plan, jo një seancë e vetme</h2>
+      <p class="lead" data-i18n="pk.lead">Problemet që kanë ardhur ngadalë zakonisht kërkojnë disa seanca. Paketat e bëjnë çmimin më të favorshëm.</p>
+    </header>
+    <div class="plan">
+      <ul class="plan-rows">
+        <li><span class="dots" style="--n:1" aria-hidden="true"></span><span class="nm" data-i18n="pk.single">Seancë e vetme, 60 min</span><span class="pr">4,000 L</span></li>
+        <li><span class="dots" style="--n:6" aria-hidden="true"></span><span class="nm" data-i18n="pk.p6">Paketë me 6 seanca</span><span class="pr">3,200 L <small data-i18n="pk.mark">*</small></span></li>
+        <li><span class="dots" style="--n:12" aria-hidden="true"></span><span class="nm" data-i18n="pk.p12">Paketë me 12 seanca</span><span class="pr">3,200 L <small data-i18n="pk.mark">*</small></span></li>
+      </ul>
+      <p class="todo" data-i18n="pk.todo">TODO (klinika): në Easybook çmimi i paketave është 3,200 L. Konfirmoni nëse është për seancë apo për të gjithë paketën.</p>
+      <a class="btn" href="#booking" data-book-service="physio" data-i18n="pk.cta">Rezervo seancën e parë</a>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="sec sec-alt">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="h2" data-i18n="tm.title">Njerëzit që të presin</h2>
+    </header>
+    <div class="team">
+      <div class="team-tabs" id="teamTabs" role="tablist" aria-orientation="vertical"></div>
+      <div class="team-card" id="teamCard" role="tabpanel"></div>
+    </div>
+    <p class="todo" data-i18n="tm.todo">TODO (klinika): shtoni specialitetin dhe një foto për secilin terapist.</p>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="sec booking">
+  <div class="wrap book-grid">
+    <aside class="book-side">
+      <h2 class="h2" data-i18n="bk.title">Kërko një orar</h2>
+      <p class="lead" data-i18n="bk.lead">Katër hapa të shkurtër. Pyetjet e ndihmojnë terapistin të përgatitet para se të vish.</p>
+      <ol class="progress" id="progress" aria-label="Progress">
+        <li data-p="1"><span>1</span><b data-i18n="bk.p1">Shërbimi</b></li>
+        <li data-p="2"><span>2</span><b data-i18n="bk.p2">Data dhe ora</b></li>
+        <li data-p="3"><span>3</span><b data-i18n="bk.p3">Rreth problemit</b></li>
+        <li data-p="4"><span>4</span><b data-i18n="bk.p4">Kontakti</b></li>
+      </ol>
+      <dl class="summary" id="liveSummary" aria-live="polite"></dl>
+      <p class="small" data-i18n="bk.alt">Preferon të rezervosh direkt?</p>
+      <a class="link" href="#" id="easybookLink" target="_blank" rel="noopener" data-i18n="bk.easybook">Hap Easybook</a>
+    </aside>
+
+    <div class="book-main">
+      <form id="bookingForm" novalidate autocomplete="on">
+        <p class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+
+        <!-- STEP 1 -->
+        <fieldset class="step" data-step="1">
+          <legend data-i18n="s1.legend">Çfarë të nevojitet?</legend>
+          <div class="field">
+            <p class="label" id="lblSvc" data-i18n="s1.service">Shërbimi</p>
+            <div class="opts" id="svcOpts" role="radiogroup" aria-labelledby="lblSvc"></div>
+            <p class="err" data-err="service" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="label" for="therapist" data-i18n="s1.therapist">Terapisti</label>
+            <select id="therapist" name="therapist"></select>
+          </div>
+        </fieldset>
+
+        <!-- STEP 2 -->
+        <fieldset class="step" data-step="2" hidden>
+          <legend data-i18n="s2.legend">Kur të përshtatet?</legend>
+          <div class="field">
+            <label class="label" for="date" data-i18n="s2.date">Data</label>
+            <input type="date" id="date" name="date">
+            <p class="hint" id="dateHint"></p>
+            <p class="err" data-err="date" role="alert"></p>
+          </div>
+          <div class="field">
+            <p class="label" id="lblTime" data-i18n="s2.time">Ora e fillimit</p>
+            <div class="slots" id="slots" role="radiogroup" aria-labelledby="lblTime"></div>
+            <p class="err" data-err="time" role="alert"></p>
+          </div>
+          <p class="small" data-i18n="s2.note">Kjo është një kërkesë. Klinika konfirmon disponueshmërinë me mesazh ose telefonatë.</p>
+        </fieldset>
+
+        <!-- STEP 3 -->
+        <fieldset class="step" data-step="3" hidden>
+          <legend data-i18n="s3.legend">Na trego për problemin</legend>
+
+          <div class="field">
+            <p class="label" id="lblFlags" data-i18n="s3.flags">A ke aktualisht ndonjë nga këto?</p>
+            <div class="checks" role="group" aria-labelledby="lblFlags" id="flagChecks"></div>
+            <div class="alert" id="flagAlert" role="alert" hidden></div>
+          </div>
+
+          <div class="field">
+            <p class="label" id="lblArea" data-i18n="s3.area">Ku e ndjen? (zgjidh çdo zonë që vlen)</p>
+            <div class="checks pills" role="group" aria-labelledby="lblArea" id="areaChecks"></div>
+            <p class="err" data-err="area" role="alert"></p>
+          </div>
+
+          <div class="field two">
+            <div>
+              <label class="label" for="since" data-i18n="s3.since">Që kur e ke?</label>
+              <select id="since" name="since"></select>
+              <p class="err" data-err="since" role="alert"></p>
+            </div>
+            <div>
+              <label class="label" for="severity"><span data-i18n="s3.severity">Sa e fortë është sot?</span> <output id="severityOut">5</output>/10</label>
+              <input type="range" id="severity" name="severity" min="0" max="10" value="5">
+              <div class="range-ends"><span data-i18n="s3.sevLow">pa dhimbje</span><span data-i18n="s3.sevHigh">shumë e fortë</span></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="describe" data-i18n="s3.describe">Çfarë e shton ose e pakëson dhimbjen?</label>
+            <textarea id="describe" name="describe" rows="3" maxlength="600"></textarea>
+          </div>
+
+          <div class="field two">
+            <div>
+              <p class="label" id="lblImg" data-i18n="s3.imaging">Ke bërë ekzaminime (rrezet X, rezonancë)?</p>
+              <div class="radio-row" role="radiogroup" aria-labelledby="lblImg" id="imgRadios"></div>
+            </div>
+            <div>
+              <p class="label" id="lblPrev" data-i18n="s3.prev">Ke bërë fizioterapi më parë për këtë?</p>
+              <div class="radio-row" role="radiogroup" aria-labelledby="lblPrev" id="prevRadios"></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <p class="label" id="lblCond" data-i18n="s3.cond">A ka diçka që duhet ta dimë? (opsionale)</p>
+            <div class="checks" role="group" aria-labelledby="lblCond" id="condChecks"></div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="goal" data-i18n="s3.goal">Çfarë do të dëshiroje të arrish? (opsionale)</label>
+            <textarea id="goal" name="goal" rows="2" maxlength="300"></textarea>
+          </div>
+        </fieldset>
+
+        <!-- STEP 4 -->
+        <fieldset class="step" data-step="4" hidden>
+          <legend data-i18n="s4.legend">Si të kontaktojmë?</legend>
+          <div class="field two">
+            <div>
+              <label class="label" for="fullName" data-i18n="s4.name">Emri dhe mbiemri</label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" maxlength="80">
+              <p class="err" data-err="fullName" role="alert"></p>
+            </div>
+            <div>
+              <label class="label" for="phone" data-i18n="s4.phone">Telefoni</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+355 69 000 0000" maxlength="24">
+              <p class="err" data-err="phone" role="alert"></p>
+            </div>
+          </div>
+          <div class="field two">
+            <div>
+              <label class="label" for="email"><span data-i18n="s4.email">Email</span> <span class="opt" data-i18n="opt">(opsionale)</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" maxlength="120">
+              <p class="err" data-err="email" role="alert"></p>
+            </div>
+            <div>
+              <p class="label" id="lblVia" data-i18n="s4.via">Si preferon të të kontaktojmë?</p>
+              <div class="radio-row" role="radiogroup" aria-labelledby="lblVia" id="viaRadios"></div>
+            </div>
+          </div>
+          <div class="field">
+            <p class="label" id="lblNew" data-i18n="s4.first">A ke qenë klient i Fisiopasion më parë?</p>
+            <div class="radio-row" role="radiogroup" aria-labelledby="lblNew" id="newRadios"></div>
+          </div>
+
+          <div class="review" id="review" aria-live="polite"></div>
+
+          <div class="field">
+            <label class="check consent">
+              <input type="checkbox" id="consent" name="consent">
+              <span data-i18n="s4.consent">Jam dakord që Fisiopasion t'i përdorë këto të dhëna, përfshirë informacionin shëndetësor që shkrova, vetëm për të organizuar vizitën time dhe për të më kontaktuar.</span>
+            </label>
+            <p class="err" data-err="consent" role="alert"></p>
+          </div>
+          <p class="todo" data-i18n="s4.todo">TODO (klinika): shtoni lidhjen te politika e privatësisë dhe vendosni sa kohë ruhen të dhënat.</p>
+        </fieldset>
+
+        <div class="form-error" id="formError" role="alert" hidden></div>
+
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost" id="btnBack" hidden data-i18n="bk.back">Kthehu</button>
+          <span class="count" id="stepCount"></span>
+          <button type="button" class="btn" id="btnNext" data-i18n="bk.next">Vazhdo</button>
+          <button type="submit" class="btn" id="btnSubmit" hidden data-i18n="bk.submit">Dërgo kërkesën</button>
+        </div>
+      </form>
+
+      <div class="done" id="done" hidden tabindex="-1">
+        <h3 class="h3" data-i18n="dn.title">Faleminderit. Do të të kontaktojmë së shpejti.</h3>
+        <p class="ref"><span data-i18n="dn.ref">Kodi i kërkesës</span> <b id="doneRef"></b></p>
+        <dl class="summary" id="doneSummary"></dl>
+        <p data-i18n="dn.next">Klinika do të konfirmojë orarin me telefon ose mesazh. Nëse ndryshon plan, na njofto.</p>
+        <div class="actions">
+          <a class="btn" id="doneWa" href="#" target="_blank" rel="noopener" hidden data-i18n="dn.wa">Na shkruaj në WhatsApp</a>
+          <button type="button" class="btn btn-ghost" id="doneNew" data-i18n="dn.new">Kërkesë e re</button>
+        </div>
+      </div>
+
+      <div class="done fail" id="fail" hidden tabindex="-1">
+        <h3 class="h3" data-i18n="fl.title">Diçka shkoi keq me dërgimin.</h3>
+        <p data-i18n="fl.text">Kërkesa jote nuk humbi. Provo përsëri, ose dërgoje në një mënyrë tjetër.</p>
+        <div class="actions">
+          <button type="button" class="btn" id="failRetry" data-i18n="fl.retry">Provo përsëri</button>
+          <button type="button" class="btn btn-ghost" id="failCopy" data-i18n="fl.copy">Kopjo kërkesën</button>
+          <a class="btn btn-ghost" id="failWa" href="#" target="_blank" rel="noopener" hidden>WhatsApp</a>
+          <a class="btn btn-ghost" id="failEb" href="#" target="_blank" rel="noopener" data-i18n="fl.easybook">Easybook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec sec-alt">
+  <div class="wrap contact-grid">
+    <header class="sec-head">
+      <h2 class="h2" data-i18n="ct.title">Na gjen në Rrugën Shpatajt</h2>
+      <a class="link" id="mapsLink" href="#" target="_blank" rel="noopener" data-i18n="ct.map">Hap në hartë</a>
+    </header>
+    <dl class="contact-list">
+      <div><dt data-i18n="ct.addr">Adresa</dt><dd>Rruga Shpatajt, Tiranë, Shqipëri</dd></div>
+      <div><dt data-i18n="ct.hours">Orari</dt><dd><table class="hours" id="hoursTable"></table></dd></div>
+      <div><dt data-i18n="ct.phone">Telefon</dt><dd id="phoneLine"></dd></div>
+      <div><dt>Social</dt><dd><a id="igLink" href="#" target="_blank" rel="noopener">Instagram</a> <a id="ttLink" href="#" target="_blank" rel="noopener">TikTok</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Fizioterapi Fisiopasion</span>
+    <span class="todo-inline" data-i18n="ft.todo">Koncept në zhvillim, jo faqja zyrtare.</span>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "fisiopasion-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Website and booking form for Fizioterapi Fisiopasion, Tirana",
+  "scripts": {
+    "start": "node server.js",
+    "bookings": "node scripts/list-bookings.js"
+  },
+  "engines": { "node": ">=18" }
+}
